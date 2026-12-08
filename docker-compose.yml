@@ -1,0 +1,50 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: ihp-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: ./backend
+    container_name: ihp-backend
+    restart: unless-stopped
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      MONGO_DB: healthcare_demo
+      MODEL_DIR: /app/models
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongo
+    volumes:
+      - model_data:/app/models
+
+  node-api:
+    build: ./node-api
+    container_name: ihp-node-api
+    restart: unless-stopped
+    environment:
+      PYTHON_API_URL: http://backend:8000
+      JWT_SECRET: "your_new_long_random_secret"
+ 
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+  frontend:
+    build: ./frontend
+    container_name: ihp-frontend
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    depends_on:
+      - node-api
+
+volumes:
+  mongo_data:
+  model_data:
