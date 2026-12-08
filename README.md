@@ -55,32 +55,33 @@ Users can enter health information, manage patient records, generate prediction 
 The project demonstrates the integration of Artificial Intelligence, Machine Learning, Full-Stack Development and Database Management in the healthcare domain.
 
 ---
+### 📸 Screenshots
 
-## 📸 Project Screenshots
+<div align="center">
 
-### 1. Login Page
+#### 1. Home Page
+<img src="./screenshot/home.png" alt="Home Page" width="85%" />
 
-![Login Page](./login.png)
+#### 2. Login Page
+<img src="./screenshot/login.png" alt="Login Page" width="85%" />
 
-### 2. Home Page
+#### 3. User Dashboard
+<img src="./screenshot/dashboard.png" alt="Dashboard" width="85%" />
 
-![Home Page](./home.png)
+#### 4. Patient Management
+<img src="./screenshot/patient_management.png" alt="Patient Management" width="85%" />
 
-### 3. User Dashboard
+#### 5. Health Risk Prediction
+<img src="./screenshot/prediction.png" alt="Prediction Result" width="85%" />
 
-![Dashboard](./dashboard.png)
+#### 6. PDF Prediction Report
+<img src="./screenshot/report.png" alt="PDF Report" width="85%" />
 
-### 4. Patient Management
+</div>
 
-![Patient Management](./patient_management.png)
+> 📁 All screenshots are available in the [screenshot folder](./screenshot).
 
-### 5. Health Risk Prediction
 
-![Prediction Result](./prediction.png)
-
-### 6. PDF Prediction Report
-
-![PDF Report](./report.png)
 
 ---
 
