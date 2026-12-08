@@ -1,89 +1,282 @@
-# Intelligent Healthcare Risk Estimator — Full-stack demo
+# 🏥 Intelligent Healthcare Risk Estimator
 
-## Technologies included
-- React.js + Vite (frontend)
-- Node.js + npm (frontend development/build tooling)
-- Node.js + Express (API gateway between React and Python)
-- Python + FastAPI (machine-learning service)
-- NumPy + SciPy (numerical feature calculations)
-- Scikit-learn (synthetic demo-data generation and feature scaling)
-- TensorFlow/Keras (demo neural-network classifier)
-- MongoDB + PyMongo (prediction-history storage)
-- Docker Compose (runs the services consistently on Windows using Linux containers)
+<p align="center">
+  <strong>Health Risk Predictor Project</strong>
+</p>
 
-## Important safety note
-This is an educational software demonstration. Its model is trained at startup on randomly generated synthetic data, **not real patient records or clinically validated data**. Its output is not a medical diagnosis, screening result, or medical advice. Do not use it to make healthcare decisions or enter real patient information. The displayed score only demonstrates the end-to-end software pipeline.
+<p align="center">
+  An intelligent healthcare application that estimates potential health risks using patient health parameters and Machine Learning.
+</p>
 
-## Easiest way to run on Windows
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Frontend-blue?logo=react" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-Backend-green?logo=node.js" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Python-Machine%20Learning-yellow?logo=python" alt="Python"/>
+  <img src="https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/TensorFlow-ML-orange?logo=tensorflow" alt="TensorFlow"/>
+</p>
 
-1. Install **Docker Desktop** for Windows and start it.
-2. In Docker Desktop settings, enable **Use the WSL 2 based engine** (if available).
-3. Extract this ZIP to a normal folder, for example `C:\Projects\intelligent-healthcare-fullstack`.
-4. Open that folder in VS Code: **File → Open Folder**.
-5. Open **Terminal → New Terminal**.
-6. Check Docker is running:
-   ```powershell
-   docker --version
-   docker compose version
-   ```
-7. Start the complete application:
-   ```powershell
-   docker compose up --build
-   ```
-   The first build downloads dependencies and can take several minutes.
-8. Open the frontend: http://localhost:5173
-9. API documentation: http://localhost:8000/docs
-10. To stop, press `Ctrl+C`, then run:
-    ```powershell
-    docker compose down
-    ```
-    To also delete the demo database and model volumes:
-    ```powershell
-    docker compose down -v
-    ```
+<p align="center">
+  <a href="https://github.com/kiyas77/Health-Risk-Predictor">GitHub Repository</a>
+  ·
+  <a href="https://github.com/kiyas77/Health-Risk-Predictor/issues">Report a Bug</a>
+  ·
+  <a href="https://github.com/kiyas77/Health-Risk-Predictor/issues">Request a Feature</a>
+</p>
 
-## If Docker says the WSL engine is unavailable
-Open PowerShell as Administrator and run:
-```powershell
-wsl --update
-wsl --install -d Ubuntu
-```
-Restart Windows if requested. Open Ubuntu once and complete its first-time username/password setup. Start Docker Desktop again and retry `docker compose up --build`.
+---
 
-Do not disable Microsoft Defender, Smart App Control, AppLocker, or other Windows security features. The Python ML dependencies run inside the Linux backend container, avoiding the blocked Windows SciPy DLL load shown in the earlier screenshots.
+## 📑 Table of Contents
 
-## Project layout
+- [🌟 About the Project](#-about-the-project)
+- [📸 Project Screenshots](#-project-screenshots)
+- [✨ Features](#-features)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [🏗️ Project Structure](#️-project-structure)
+- [⚙️ Installation](#️-installation)
+- [🚀 Running the Project](#-running-the-project)
+- [🐳 Docker Setup](#-docker-setup)
+- [🔑 Environment Variables](#-environment-variables)
+- [🔮 Future Enhancements](#-future-enhancements)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📄 License](#-license)
+- [👨‍💻 Developer](#-developer)
+
+---
+
+## 🌟 About the Project
+
+The **Intelligent Healthcare Risk Estimator** is a full-stack Machine Learning application designed to estimate potential health risks based on patient health parameters.
+
+The application integrates modern web development technologies with Machine Learning to provide an interactive platform for patient information management, health-risk estimation and data visualization.
+
+Users can enter health information, manage patient records, generate prediction results and view analytical information through an interactive dashboard.
+
+The project demonstrates the integration of Artificial Intelligence, Machine Learning, Full-Stack Development and Database Management in the healthcare domain.
+
+---
+
+## 📸 Project Screenshots
+
+### 1. Login Page
+
+![Login Page](./login.png)
+
+### 2. Home Page
+
+![Home Page](./home.png)
+
+### 3. User Dashboard
+
+![Dashboard](./dashboard.png)
+
+### 4. Patient Management
+
+![Patient Management](./patient_management.png)
+
+### 5. Health Risk Prediction
+
+![Prediction Result](./prediction.png)
+
+### 6. PDF Prediction Report
+
+![PDF Report](./report.png)
+
+---
+
+## ✨ Features
+
+- **User Authentication:** User registration and login functionality.
+- **Patient Management:** Add, view, update and delete patient information.
+- **Health Risk Estimation:** Estimate potential health risks using a Machine Learning model.
+- **Health Parameter Analysis:** Analyze age, BMI, glucose, systolic blood pressure, heart rate and physical activity.
+- **Interactive Dashboard:** Display patient statistics and prediction history.
+- **Data Visualization:** Bar charts and pie charts for analytical insights.
+- **Prediction History:** View previously generated prediction records.
+- **PDF Report:** Generate downloadable prediction reports.
+- **REST API Integration:** Communication between frontend and backend services.
+- **MongoDB Integration:** Store application and patient information.
+- **Docker Support:** Docker configuration for running application services.
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+
+### Database
+- MongoDB
+- Mongoose
+
+### Machine Learning and Data Science
+- Python
+- TensorFlow
+- Scikit-learn
+- NumPy
+- SciPy
+
+### Tools and Technologies
+- Visual Studio Code
+- Git and GitHub
+- Docker
+- Docker Compose
+- Postman
+
+---
+
+## 🏗️ Project Structure
+
 ```text
-intelligent-healthcare-fullstack/
+Health-Risk-Predictor/
+│
+├── backend/
+│   ├── app/
+│   │   └── main.py
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── style.css
+│   │   └── ...
+│   ├── package.json
+│   └── index.html
+│
+├── node-api/
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+│
+├── login.png
+├── home.png
+├── dashboard.png
+├── patient_management.png
+├── prediction.png
+├── report.png
+│
 ├── docker-compose.yml
 ├── README.md
-├── node-api/
-│   ├── Dockerfile
-│   ├── package.json
-│   └── server.js
-├── backend/
-│   ├── Dockerfile
-│   ├── requirements.txt
-│   └── app/
-│       └── main.py
-└── frontend/
-    ├── Dockerfile
-    ├── package.json
-    ├── index.html
-    └── src/
-        ├── main.jsx
-        ├── App.jsx
-        └── style.css
+└── .gitignore
 ```
 
-## Troubleshooting
-- `docker` is not recognized: install Docker Desktop, then close and reopen VS Code.
-- Docker daemon/engine error: launch Docker Desktop and wait until it says it is running.
-- Port already in use: stop the other app using port 5173, 8000, or 27017, then retry.
-- To view logs: `docker compose logs -f backend` or `docker compose logs -f frontend`.
-- If you change dependencies, rebuild: `docker compose up --build`.
+---
 
-## Interview explanation
-"This is a full-stack educational healthcare-risk estimation demo. React provides the user interface; a Node.js/Express API gateway receives browser requests and forwards them to a Python FastAPI machine-learning service. NumPy and SciPy handle numerical calculations, Scikit-learn prepares synthetic demo data and scales features, and TensorFlow trains a small neural network. MongoDB stores demo prediction history. Docker Compose runs the services in isolated Linux containers."
+## ⚙️ Installation
 
-Only claim these technologies as implemented after you have successfully run the project and verified the features on your machine.
+### Prerequisites
+
+Install the following software before running the project:
+
+- Node.js and npm
+- Python 3
+- MongoDB
+- Git
+- Visual Studio Code
+- Docker Desktop (optional)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/kiyas77/Health-Risk-Predictor.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd Health-Risk-Predictor
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+cd frontend
+npm install
+```
+
+### 4. Install Node.js Backend Dependencies
+
+Open another terminal:
+
+```bash
+cd node-api
+npm install
+```
+
+### 5. Install Python Dependencies
+
+Open another terminal:
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Install the Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 🚀 Running the Project
+
+Run the following three services in separate VS Code terminals.
+
+### Terminal 1: Python Machine Learning Backend
+
+```bash
+cd backend
+```
+
+Activate the virtual environment if it is not already active:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Start the Python API:
+
+```bash
+python -m uvicorn app.main:app --reload --port 8000
+```
+
+### Terminal 2: Node.js API Server
+
+```bash
+cd node-api
+npm start
+```
+
+### Terminal 3: React Frontend
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open the frontend URL displayed in the terminal. Usually:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## 🐳
