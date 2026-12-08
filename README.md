@@ -58,12 +58,12 @@ The project demonstrates the integration of Artificial Intelligence, Machine Lea
 ### 📸 Screenshots
 
 <div align="center">
-
-#### 1. Home Page
-<img src="./screenshot/home.png" alt="Home Page" width="85%" />
-
-#### 2. Login Page
+  
+#### 1. Login Page
 <img src="./screenshot/login.png" alt="Login Page" width="85%" />
+
+#### 2. Home Page
+<img src="./screenshot/home.png" alt="Home Page" width="85%" />
 
 #### 3. User Dashboard
 <img src="./screenshot/dashboard.png" alt="Dashboard" width="85%" />
