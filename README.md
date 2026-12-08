@@ -352,11 +352,8 @@ This project is developed for educational and academic purposes.
 
 ## 🤝 Contact
 
-Developer: Kiyas Mohamed
-
-GitHub: kiyas77
-
-LinkedIn: Kiyas Mohamed
+Email - <a href="mailto:kiyasmohamed174@gmail.com">kiyasmohamed174@gmail.com</a>
+LinkedIn - [kiyas_mohamed](https://www.linkedin.com/in/s-kiyas-mohamed-580a36409)
 
 ## 💎 Acknowledgements
 
