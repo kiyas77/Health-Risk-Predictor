@@ -292,7 +292,7 @@ To stop the containers:
 
 docker compose down
 
-📝 TODOs & Planned Features
+## 📝 TODOs & Planned Features
 
 Improve Machine Learning model performance.
 
@@ -312,7 +312,7 @@ Deploy the complete application.
 
 Enhance mobile responsiveness.
 
-👋 Contributing
+## 👋 Contributing
 
 Contributions are welcome!
 
@@ -328,7 +328,7 @@ Open a Pull Request.
 
 Don't forget to give the project a ⭐ star!
 
-❔ FAQ
+## ❔ FAQ
 
 Q: What is the purpose of this project?
 
@@ -346,11 +346,11 @@ Q: Does this application provide medical diagnosis?
 
 No. It is an educational health-risk estimation project and does not replace professional medical advice or diagnosis.
 
-⚠️ License
+## ⚠️ License
 
 This project is developed for educational and academic purposes.
 
-🤝 Contact
+## 🤝 Contact
 
 Developer: Kiyas Mohamed
 
@@ -358,7 +358,7 @@ GitHub: kiyas77
 
 LinkedIn: Kiyas Mohamed
 
-💎 Acknowledgements
+## 💎 Acknowledgements
 
 React.js
 
