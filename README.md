@@ -280,4 +280,107 @@ http://localhost:5173
 
 ---
 
-## 🐳
+## 🐳 Docker Setup
+
+This project includes Docker configuration files.
+
+To build and start the configured services:
+
+docker compose up --build
+
+To stop the containers:
+
+docker compose down
+
+📝 TODOs & Planned Features
+
+Improve Machine Learning model performance.
+
+Add additional health parameters.
+
+Enhance prediction accuracy.
+
+Improve dashboard analytics.
+
+Add advanced patient health analysis.
+
+Enhance PDF report generation.
+
+Improve application security.
+
+Deploy the complete application.
+
+Enhance mobile responsiveness.
+
+👋 Contributing
+
+Contributions are welcome!
+
+Fork the Project.
+
+Create your Feature Branch (git checkout -b feature/AmazingFeature).
+
+Commit your Changes (git commit -m 'Add some feature').
+
+Push to the Branch (git push origin feature/AmazingFeature).
+
+Open a Pull Request.
+
+Don't forget to give the project a ⭐ star!
+
+❔ FAQ
+
+Q: What is the purpose of this project?
+
+To estimate potential health risks using patient health information and Machine Learning.
+
+Q: Which technologies are used?
+
+React.js, Node.js, Express.js, MongoDB, Python, NumPy, SciPy, Scikit-learn, and TensorFlow.
+
+Q: Does the application generate reports?
+
+Yes. The application supports downloadable PDF health reports.
+
+Q: Does this application provide medical diagnosis?
+
+No. It is an educational health-risk estimation project and does not replace professional medical advice or diagnosis.
+
+⚠️ License
+
+This project is developed for educational and academic purposes.
+
+🤝 Contact
+
+Developer: Kiyas Mohamed
+
+GitHub: kiyas77
+
+LinkedIn: Kiyas Mohamed
+
+💎 Acknowledgements
+
+React.js
+
+Node.js
+
+MongoDB
+
+Python
+
+NumPy
+
+SciPy
+
+Scikit-learn
+
+TensorFlow
+
+Docker
+
+OpenAI
+
+Shields.io
+
+<p align="right">
+  <a href="#readme-top">Back to top ⬆️</a>
